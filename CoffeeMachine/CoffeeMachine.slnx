@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CoffeeMachineEXCEPTIONS/CoffeeMachineEXCEPTIONS.csproj" />
+  <Project Path="MODEL/MODEL.csproj" />
+  <Project Path="VIEW/VIEW.csproj" />
+  <Project Path="VIEWMODEL/VIEWMODEL.csproj" />
+</Solution>
